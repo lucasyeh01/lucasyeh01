@@ -16,11 +16,11 @@ The experiment code compares a baseline LSTM with two approaches to market regim
 
 ## Applied AI
 
-**[Explaining sentiment predictions](https://github.com/lucasyeh01/explainable-sentiment-lab)** &nbsp; ? &nbsp; DistilBERT, LIME, Streamlit
+**[Explaining sentiment predictions](https://github.com/lucasyeh01/explainable-sentiment-lab)** &nbsp; &middot; &nbsp; DistilBERT, LIME, Streamlit
 
 Change a word in a film review and compare the predictions. The interface shows local word contributions alongside attention scores so readers can see where the two methods differ.
 
-**[ProgressPal](https://github.com/lucasyeh01/progresspal-learning-platform)** &nbsp; ? &nbsp; Django, LangChain, Chroma
+**[ProgressPal](https://github.com/lucasyeh01/progresspal-learning-platform)** &nbsp; &middot; &nbsp; Django, LangChain, Chroma
 
 A team project connecting lessons and quizzes with a tutor that retrieves course material to answer questions. The public code excludes participant records and teaching materials.
 
